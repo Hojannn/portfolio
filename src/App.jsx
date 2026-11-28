@@ -6,19 +6,33 @@ import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
 import Certificates from './components/Certificates.jsx'
 import Contact from './components/Contact.jsx'
+import useRoute from './hooks/useRoute.js'
+
+// Each navbar link shows one page; the page is picked from the URL hash.
+const pages = {
+  home: () => (
+    <>
+      <Hero />
+      <Marquee />
+    </>
+  ),
+  about: About,
+  stack: Skills,
+  projects: Projects,
+  certificates: Certificates,
+  contact: Contact,
+}
 
 export default function App() {
+  const route = useRoute()
+  const Page = pages[route]
+
   return (
-    <div id="top" className="min-h-screen overflow-x-clip bg-bg font-sans text-fg transition-colors">
-      <Navbar />
-      <main>
-        <Hero />
-        <Marquee />
-        <About />
-        <Skills />
-        <Projects />
-        <Certificates />
-        <Contact />
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-bg font-sans text-fg transition-colors">
+      <Navbar route={route} />
+      {/* last section stretches so its background fills short pages */}
+      <main className="flex flex-1 flex-col [&>section:last-child]:flex-1">
+        <Page />
       </main>
     </div>
   )

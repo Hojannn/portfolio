@@ -5,7 +5,7 @@ export default function About() {
   const { about, stats } = site
 
   return (
-    <section id="about" className="bg-bg-alt">
+    <section className="bg-bg-alt">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 py-[88px] lg:gap-24 lg:px-20 lg:py-[140px]">
         <div className="flex flex-col gap-10 lg:flex-row lg:gap-16">
           <SectionLabel index="02">About me</SectionLabel>

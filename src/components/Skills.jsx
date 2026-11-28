@@ -16,7 +16,7 @@ const skillGroups = [
 
 export default function Skills() {
   return (
-    <section id="stack" className="bg-bg">
+    <section className="bg-bg">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 py-[88px] lg:gap-20 lg:px-20 lg:py-[140px]">
         <SectionHeader index="03" label="Tech stack" bold="Tools I" italic="build with." meta="Always learning" />
 

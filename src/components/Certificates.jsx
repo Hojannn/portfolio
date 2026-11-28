@@ -5,7 +5,7 @@ export default function Certificates() {
   const total = String(certificates.length).padStart(2, '0')
 
   return (
-    <section id="certificates" className="bg-bg">
+    <section className="bg-bg">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 py-[88px] lg:gap-20 lg:px-20 lg:py-[140px]">
         <SectionHeader index="05" label="Certificates" bold="Proof of" italic="learning." meta={`${total} total`} />
 

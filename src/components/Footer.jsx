@@ -7,9 +7,9 @@ export default function Footer() {
         © {new Date().getFullYear()} {site.firstName} {site.lastName}
       </span>
       <span className="hidden lg:inline">Designed in black &amp; white</span>
-      <a href="#top" className="hover:text-fg">
-        <span className="lg:hidden">Top ↑</span>
-        <span className="hidden lg:inline">Back to top ↑</span>
+      <a href="#" className="hover:text-fg">
+        <span className="lg:hidden">Home ↑</span>
+        <span className="hidden lg:inline">Back to home ↑</span>
       </a>
     </footer>
   )

@@ -12,7 +12,7 @@ export default function Contact() {
   ]
 
   return (
-    <section id="contact" className="bg-bg-alt">
+    <section className="bg-bg-alt">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 pt-[88px] pb-8 lg:gap-16 lg:px-20 lg:pt-[140px] lg:pb-12">
         <SectionLabel index="06">Contact</SectionLabel>
 

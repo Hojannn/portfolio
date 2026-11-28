@@ -8,7 +8,7 @@ export default function Projects() {
   const range = `${Math.min(...years)} — ${Math.max(...years)}`
 
   return (
-    <section id="projects" className="bg-bg-alt">
+    <section className="bg-bg-alt">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-14 px-6 py-[88px] lg:gap-20 lg:px-20 lg:py-[140px]">
         <SectionHeader index="04" label="Selected projects" bold="Things I've" italic="built." meta={range} />
 

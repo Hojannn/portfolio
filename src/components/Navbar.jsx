@@ -11,14 +11,16 @@ const links = [
   { label: 'Contact', href: '#contact' },
 ]
 
-export default function Navbar() {
+export default function Navbar({ route }) {
   const [open, setOpen] = useState(false)
+  const isActive = (href) => href === `#${route}`
 
   return (
-    <header className="relative z-50 mx-auto max-w-[1440px] px-6 pt-5 lg:px-20 lg:pt-8">
+    <header className="relative z-50 mx-auto w-full max-w-[1440px] px-6 pt-5 lg:px-20 lg:pt-8">
       <nav className="flex items-center justify-between lg:border-b lg:border-line lg:pb-6">
         <a
-          href="#top"
+          href="#"
+          aria-label="Home"
           className="font-display text-[22px] font-bold tracking-[-0.03em] text-fg lg:text-[26px]"
         >
           {site.initials}
@@ -27,7 +29,13 @@ export default function Navbar() {
         <ul className="hidden gap-10 font-mono text-[14px] text-muted lg:flex">
           {links.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="transition-colors hover:text-fg">
+              <a
+                href={l.href}
+                aria-current={isActive(l.href) ? 'page' : undefined}
+                className={`transition-colors hover:text-fg ${
+                  isActive(l.href) ? 'text-fg underline underline-offset-[6px]' : ''
+                }`}
+              >
                 {l.label}
               </a>
             </li>
@@ -59,7 +67,12 @@ export default function Navbar() {
         >
           {links.map((l) => (
             <li key={l.href} className="border-b border-line last:border-b-0">
-              <a href={l.href} onClick={() => setOpen(false)} className="block px-4 py-3 text-fg">
+              <a
+                href={l.href}
+                onClick={() => setOpen(false)}
+                aria-current={isActive(l.href) ? 'page' : undefined}
+                className={`block px-4 py-3 ${isActive(l.href) ? 'bg-fg text-bg' : 'text-fg'}`}
+              >
                 {l.label}
               </a>
             </li>

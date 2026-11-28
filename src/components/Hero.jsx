@@ -9,7 +9,7 @@ import photoBody from '../assets/figma/photo-body.svg'
 
 export default function Hero() {
   return (
-    <section className="mx-auto max-w-[1440px] px-6 pb-10 lg:px-20 lg:pb-14">
+    <section className="mx-auto w-full max-w-[1440px] px-6 pb-10 lg:px-20 lg:pb-14">
       <div className="flex flex-col gap-10 pt-10 lg:flex-row lg:items-end lg:gap-16 lg:pt-24 lg:pb-[88px]">
         <div className="flex flex-col gap-10 lg:flex-1 lg:gap-8">
           <div className="flex flex-col gap-1 lg:gap-8">
@@ -69,7 +69,7 @@ export default function Hero() {
         ))}
         <div className="hidden flex-1 items-end justify-end lg:flex">
           <a href="#about" className="text-[14px] text-fg hover:underline">
-            Scroll ↓
+            About me →
           </a>
         </div>
       </dl>
