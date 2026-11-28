@@ -2,30 +2,40 @@
 // Example: import libraryShot from '../assets/images/library.png'
 const projects = [
   {
-    title: 'Library Management System',
+    title: 'Project Title One',
+    year: 2026,
     description:
-      'A system for managing books, members, and borrowing records.',
-    tags: ['Python', 'OOP'],
+      'A full-stack web app that solves a real problem. Describe the goal, the outcome, and what you personally built.',
+    tags: ['React', 'Node.js', 'PostgreSQL'],
     image: null,
-    github: 'https://github.com/',
-    live: null,
+    link: 'https://github.com/',
   },
   {
-    title: 'Data Structures Lab Activities',
+    title: 'Project Title Two',
+    year: 2025,
     description:
-      'Implementations of queues, stacks, and linked lists from coursework.',
-    tags: ['Python', 'Data Structures'],
+      'A systems or backend project — e.g. a compiler, a scheduler, or an API. Mention scale, speed or a hard bug you fixed.',
+    tags: ['C++', 'Linux', 'Docker'],
     image: null,
-    github: 'https://github.com/',
-    live: null,
+    link: 'https://github.com/',
   },
   {
-    title: 'Personal Portfolio',
-    description: 'This site. Built with React, Vite, and Tailwind CSS.',
-    tags: ['React', 'Tailwind', 'Vite'],
+    title: 'Project Title Three',
+    year: 2025,
+    description:
+      'A machine learning or data project. Name the dataset, the model, and the result in one clear sentence.',
+    tags: ['Python', 'PyTorch', 'Pandas'],
     image: null,
-    github: 'https://github.com/',
-    live: null,
+    link: 'https://github.com/',
+  },
+  {
+    title: 'Project Title Four',
+    year: 2024,
+    description:
+      'A mobile app, game, or hackathon build. Say what it does and anything it won or who used it.',
+    tags: ['Flutter', 'Firebase'],
+    image: null,
+    link: 'https://github.com/',
   },
 ]
 

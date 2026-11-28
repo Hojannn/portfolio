@@ -2,6 +2,71 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Design tokens — names match the Figma variables (color/fg, color/muted, ...) */
+:root {
+  --fg: #0a0a0a;
+  --muted: #6b6b6b;
+  --subtle: #a3a3a3;
+  --line: #dadada;
+  --bg: #ffffff;
+  --bg-alt: #f4f4f4;
+  --ph: #ebebeb;
+  --ph-shape: #d4d4d4;
+}
+
+/* Provisional dark values — to be replaced with the Figma dark mode page */
+.dark {
+  --fg: #f5f5f5;
+  --muted: #a3a3a3;
+  --subtle: #6b6b6b;
+  --line: #2a2a2a;
+  --bg: #0a0a0a;
+  --bg-alt: #121212;
+  --ph: #1c1c1c;
+  --ph-shape: #2e2e2e;
+}
+
+@theme inline {
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-line: var(--line);
+  --color-bg: var(--bg);
+  --color-bg-alt: var(--bg-alt);
+  --color-ph: var(--ph);
+  --color-ph-shape: var(--ph-shape);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
 }

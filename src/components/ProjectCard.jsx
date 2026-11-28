@@ -1,38 +1,35 @@
-export default function ProjectCard({ title, description, tags = [], image, github, live }) {
+export default function ProjectCard({ index, title, year, description, tags = [], image, link }) {
   return (
-    <article className="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+    <article className="flex flex-col gap-[18px] lg:gap-6">
       {image ? (
-        <img src={image} alt={`${title} screenshot`} className="aspect-video w-full object-cover" />
+        <img
+          src={image}
+          alt={`${title} screenshot`}
+          className="aspect-[16/10] w-full border border-line object-cover lg:aspect-[620/400]"
+        />
       ) : (
-        <div className="flex aspect-video items-center justify-center bg-slate-100 text-sm text-slate-400 dark:bg-slate-800">
-          No screenshot yet
+        <div className="flex aspect-[16/10] w-full items-center justify-center border border-line bg-ph font-mono text-[12px] text-muted lg:aspect-[620/400] lg:text-[13px]">
+          [ project screenshot · 16:10 ]
         </div>
       )}
-      <div className="flex flex-1 flex-col p-5">
-        <h3 className="text-lg font-semibold text-slate-900 dark:text-white">{title}</h3>
-        <p className="mt-2 flex-1 text-sm text-slate-600 dark:text-slate-400">{description}</p>
-        <ul className="mt-4 flex flex-wrap gap-2">
-          {tags.map((t) => (
-            <li
-              key={t}
-              className="rounded bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
-            >
-              {t}
-            </li>
-          ))}
-        </ul>
-        <div className="mt-4 flex gap-4 text-sm font-medium">
-          {github && (
-            <a href={github} target="_blank" rel="noreferrer" className="text-indigo-600 hover:underline dark:text-indigo-400">
-              Code
-            </a>
-          )}
-          {live && (
-            <a href={live} target="_blank" rel="noreferrer" className="text-indigo-600 hover:underline dark:text-indigo-400">
-              Live demo
-            </a>
-          )}
-        </div>
+
+      <div className="flex items-center gap-4">
+        <span className="font-mono text-[14px] text-muted">{String(index).padStart(2, '0')}</span>
+        <h3 className="flex-1 font-display text-[26px] font-bold tracking-[-0.02em] text-fg lg:text-[34px]">
+          {title}
+        </h3>
+        <span className="font-mono text-[14px] text-muted">{year}</span>
+      </div>
+
+      <p className="font-sans text-[15px] leading-[1.5] text-muted lg:text-[17px]">{description}</p>
+
+      <div className="flex items-center justify-between gap-4 border-t border-fg pt-4 font-mono text-[12px] text-fg lg:text-[13px]">
+        <span>{tags.join(' · ')}</span>
+        {link && (
+          <a href={link} target="_blank" rel="noreferrer" className="shrink-0 font-medium hover:underline">
+            View project ↗
+          </a>
+        )}
       </div>
     </article>
   )
