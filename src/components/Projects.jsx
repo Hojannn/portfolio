@@ -9,7 +9,7 @@ export default function Projects() {
 
   return (
     <section className="bg-bg-alt">
-      <div className="mx-auto flex max-w-[1440px] flex-col gap-14 px-6 py-[88px] lg:gap-20 lg:px-20 lg:py-[140px]">
+      <div className="page-container section-y flex flex-col gap-14 lg:gap-20">
         <SectionHeader index="04" label="Selected projects" bold="Things I've" italic="built." meta={range} />
 
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-x-10 lg:gap-y-24">

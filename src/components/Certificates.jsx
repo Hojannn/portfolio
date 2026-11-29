@@ -6,7 +6,7 @@ export default function Certificates() {
 
   return (
     <section className="bg-bg">
-      <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 py-[88px] lg:gap-20 lg:px-20 lg:py-[140px]">
+      <div className="page-container section-y flex flex-col gap-10 lg:gap-20">
         <SectionHeader index="05" label="Certificates" bold="Proof of" italic="learning." meta={`${total} total`} />
 
         <ol className="border-b border-line">

@@ -16,7 +16,7 @@ export default function Navbar({ route }) {
   const isActive = (href) => href === `#${route}`
 
   return (
-    <header className="relative z-50 mx-auto w-full max-w-[1440px] px-6 pt-5 lg:px-20 lg:pt-8">
+    <header className="page-container relative z-50 pt-5 lg:pt-8">
       <nav className="flex items-center justify-between lg:border-b lg:border-line lg:pb-6">
         <a
           href="#"
@@ -63,7 +63,7 @@ export default function Navbar({ route }) {
       {open && (
         <ul
           id="mobile-menu"
-          className="absolute inset-x-6 top-full mt-2 border border-line bg-bg font-mono text-[14px] lg:hidden"
+          className="absolute inset-x-(--page-gutter) top-full mt-2 border border-line bg-bg font-mono text-[14px] lg:hidden"
         >
           {links.map((l) => (
             <li key={l.href} className="border-b border-line last:border-b-0">

@@ -6,7 +6,7 @@ export default function About() {
 
   return (
     <section className="bg-bg-alt">
-      <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 py-[88px] lg:gap-24 lg:px-20 lg:py-[140px]">
+      <div className="page-container section-y flex flex-col gap-10 lg:gap-24">
         <div className="flex flex-col gap-10 lg:flex-row lg:gap-16">
           <SectionLabel index="02">About me</SectionLabel>
           <div className="flex flex-1 flex-col gap-10 lg:gap-12">

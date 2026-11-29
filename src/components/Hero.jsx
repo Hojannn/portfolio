@@ -9,16 +9,16 @@ import photoBody from '../assets/figma/photo-body.svg'
 
 export default function Hero() {
   return (
-    <section className="mx-auto w-full max-w-[1440px] px-6 pb-10 lg:px-20 lg:pb-14">
+    <section className="page-container pb-10 lg:pb-14">
       <div className="flex flex-col gap-10 pt-10 lg:flex-row lg:items-end lg:gap-16 lg:pt-24 lg:pb-[88px]">
         <div className="flex flex-col gap-10 lg:flex-1 lg:gap-8">
           <div className="flex flex-col gap-1 lg:gap-8">
             <p className="font-mono text-[12px] text-muted lg:text-[14px]">(01) — Portfolio {site.year}</p>
             <h1 className="flex flex-col leading-[0.92] whitespace-nowrap text-fg">
-              <span className="font-display text-[clamp(76px,12.8vw,184px)] font-bold tracking-[-0.06em] lg:-mb-7">
+              <span className="font-display text-[clamp(76px,12.8vw,150px)] font-bold tracking-[-0.06em] lg:-mb-7">
                 {site.firstName}
               </span>
-              <span className="font-serif text-[clamp(84px,14.2vw,204px)] tracking-[-0.03em] italic">
+              <span className="font-serif text-[clamp(84px,14.2vw,175px)] tracking-[-0.03em] italic">
                 {site.lastName}.
               </span>
             </h1>

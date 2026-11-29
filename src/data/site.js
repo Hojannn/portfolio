@@ -1,8 +1,8 @@
 // Your personal details — edit these and the whole site updates.
 const site = {
-  firstName: 'Firstname',
-  lastName: 'Lastname',
-  initials: 'YN.',
+  firstName: 'Eryck Jouhann',
+  lastName: 'Cadawas',
+  initials: 'EJC.', // logo in the navbar — click it to go back to the home page
   year: 2026,
   status: 'Open to internships',
   tagline:
@@ -10,9 +10,9 @@ const site = {
 
   // `short` is shown on small screens when the full value is too long
   facts: [
-    { label: 'Based in', value: 'City, Country' },
-    { label: 'Studying', value: 'BS Computer Science · Year 3' },
-    { label: 'Focus', value: 'Web · Systems · Machine Learning', short: 'Web · Systems · ML' },
+    { label: 'Based in', value: 'Paete, Laguna' },
+    { label: 'Studying', value: 'BS Computer Science · Year 2' },
+    { label: 'Focus', value: 'Web Development · Game Development · Machine Learning', short: 'WebDev · GameDev · ML' },
   ],
 
   marquee: [
@@ -24,7 +24,7 @@ const site = {
   ],
 
   about: {
-    statement: "I'm a computer science student who loves turning messy problems into",
+    statement: "I'm a computer science student who loves building fun and useful projects. I enjoy working on both the backend systems and the interfaces that people actually use.",
     highlight: 'clean, fast software',
     paragraphs: [
       'Write a short intro here: where you study, what got you into computer science, and what kind of problems you enjoy working on most.',
@@ -33,14 +33,14 @@ const site = {
   },
 
   stats: [
-    { value: '3rd', label: 'Year level' },
+    { value: '2nd', label: 'Year level' },
     { value: '3.8', label: 'GPA / 4.0' },
     { value: '12+', label: 'Projects shipped', short: 'Projects' },
     { value: '05', label: 'Certificates' },
   ],
 
-  email: 'your.email@example.com',
-  github: 'https://github.com/',
+  email: 'jouhanncadawas@gmail.com',
+  github: 'https://github.com/Hojannn',
   linkedin: 'https://linkedin.com/',
   resume: '/resume.pdf',
 }

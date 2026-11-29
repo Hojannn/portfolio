@@ -13,7 +13,7 @@ export default function Contact() {
 
   return (
     <section className="bg-bg-alt">
-      <div className="mx-auto flex max-w-[1440px] flex-col gap-10 px-6 pt-[88px] pb-8 lg:gap-16 lg:px-20 lg:pt-[140px] lg:pb-12">
+      <div className="page-container flex flex-col gap-10 pt-(--section-y) pb-8 lg:gap-16 lg:pb-12">
         <SectionLabel index="06">Contact</SectionLabel>
 
         <h2 className="font-display text-[clamp(56px,10.4vw,150px)] leading-[0.92] font-bold tracking-[-0.06em] text-fg">
