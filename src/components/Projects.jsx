@@ -23,7 +23,7 @@ export default function Projects() {
             href={site.github}
             target="_blank"
             rel="noreferrer"
-            className="font-mono text-[14px] font-medium text-fg hover:underline lg:text-[15px]"
+            className="font-mono text-[14px] font-medium link-anim text-fg lg:text-[15px]"
           >
             See all projects on GitHub ↗
           </a>

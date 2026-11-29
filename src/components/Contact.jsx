@@ -3,7 +3,7 @@ import { SectionLabel } from './SectionHeader.jsx'
 import Footer from './Footer.jsx'
 
 const pill =
-  'flex-1 rounded-full border border-fg px-3 py-3 text-center font-mono text-[12px] font-medium whitespace-nowrap transition-colors lg:flex-none lg:px-6 lg:py-[14px] lg:text-[14px]'
+  'flex-1 rounded-full border border-fg px-3 py-3 text-center font-mono text-[12px] font-medium press whitespace-nowrap lg:flex-none lg:px-6 lg:py-[14px] lg:text-[14px]'
 
 export default function Contact() {
   const socials = [

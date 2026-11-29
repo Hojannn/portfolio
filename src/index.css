@@ -81,11 +81,78 @@ body {
   animation: marquee 40s linear infinite;
 }
 
+/* Page switch: new page fades in and rises slightly */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+.animate-page {
+  animation: page-in 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Mobile menu: drops in from slightly above */
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+.animate-menu {
+  animation: menu-in 0.2s ease-out;
+}
+
+/* Underline that grows from the left on hover (stays full on the current page) */
+.link-anim {
+  position: relative;
+}
+
+.link-anim::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.link-anim:hover::after,
+.link-anim[aria-current="page"]::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Buttons sink a little when pressed */
+.press {
+  transition-property: color, background-color, border-color, transform;
+  transition-duration: 0.2s;
+}
+
+.press:active {
+  transform: scale(0.96);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .animate-marquee {
+  .animate-marquee,
+  .animate-page,
+  .animate-menu {
     animation: none;
+  }
+  .link-anim::after,
+  .press {
+    transition: none;
+  }
+  .press:active {
+    transform: none;
   }
 }

@@ -31,7 +31,7 @@ export default function App() {
     <div className="flex min-h-screen flex-col overflow-x-clip bg-bg font-sans text-fg transition-colors">
       <Navbar route={route} />
       {/* last section stretches so its background fills short pages */}
-      <main className="flex flex-1 flex-col [&>section:last-child]:flex-1">
+      <main key={route} className="animate-page flex flex-1 flex-col [&>section:last-child]:flex-1">
         <Page />
       </main>
     </div>

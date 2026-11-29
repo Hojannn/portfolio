@@ -32,9 +32,7 @@ export default function Navbar({ route }) {
               <a
                 href={l.href}
                 aria-current={isActive(l.href) ? 'page' : undefined}
-                className={`transition-colors hover:text-fg ${
-                  isActive(l.href) ? 'text-fg underline underline-offset-[6px]' : ''
-                }`}
+                className={`link-anim transition-colors hover:text-fg ${isActive(l.href) ? 'text-fg' : ''}`}
               >
                 {l.label}
               </a>
@@ -53,7 +51,7 @@ export default function Navbar({ route }) {
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            className="cursor-pointer font-mono text-[13px] text-fg lg:hidden"
+            className="press cursor-pointer font-mono text-[13px] text-fg lg:hidden"
           >
             {open ? 'Close' : 'Menu'}
           </button>
@@ -63,7 +61,7 @@ export default function Navbar({ route }) {
       {open && (
         <ul
           id="mobile-menu"
-          className="absolute inset-x-(--page-gutter) top-full mt-2 border border-line bg-bg font-mono text-[14px] lg:hidden"
+          className="animate-menu absolute inset-x-(--page-gutter) top-full mt-2 border border-line bg-bg font-mono text-[14px] lg:hidden"
         >
           {links.map((l) => (
             <li key={l.href} className="border-b border-line last:border-b-0">
@@ -71,7 +69,7 @@ export default function Navbar({ route }) {
                 href={l.href}
                 onClick={() => setOpen(false)}
                 aria-current={isActive(l.href) ? 'page' : undefined}
-                className={`block px-4 py-3 ${isActive(l.href) ? 'bg-fg text-bg' : 'text-fg'}`}
+                className={`block px-4 py-3 transition-colors ${isActive(l.href) ? 'bg-fg text-bg' : 'text-fg'}`}
               >
                 {l.label}
               </a>

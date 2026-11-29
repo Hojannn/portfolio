@@ -68,7 +68,7 @@ export default function Hero() {
           </div>
         ))}
         <div className="hidden flex-1 items-end justify-end lg:flex">
-          <a href="#about" className="text-[14px] text-fg hover:underline">
+          <a href="#about" className="link-anim text-[14px] text-fg">
             About me →
           </a>
         </div>

@@ -11,10 +11,10 @@ export default function ThemeToggle() {
       type="button"
       onClick={toggleTheme}
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-      className="relative h-[38px] w-[76px] shrink-0 cursor-pointer rounded-full border border-subtle"
+      className="press relative h-[38px] w-[76px] shrink-0 cursor-pointer rounded-full border border-subtle"
     >
       <span
-        className={`absolute top-[3px] left-[3px] size-[30px] rounded-full bg-fg transition-transform duration-300 ${
+        className={`absolute top-[3px] left-[3px] size-[30px] rounded-full bg-fg transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           isDark ? 'translate-x-[38px]' : ''
         }`}
       />

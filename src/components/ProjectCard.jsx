@@ -26,7 +26,7 @@ export default function ProjectCard({ index, title, year, description, tags = []
       <div className="flex items-center justify-between gap-4 border-t border-fg pt-4 font-mono text-[12px] text-fg lg:text-[13px]">
         <span>{tags.join(' · ')}</span>
         {link && (
-          <a href={link} target="_blank" rel="noreferrer" className="shrink-0 font-medium hover:underline">
+          <a href={link} target="_blank" rel="noreferrer" className="link-anim shrink-0 font-medium">
             View project ↗
           </a>
         )}

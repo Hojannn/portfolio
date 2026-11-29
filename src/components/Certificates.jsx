@@ -17,7 +17,7 @@ export default function Certificates() {
                 href={c.link}
                 target="_blank"
                 rel="noreferrer"
-                className="shrink-0 font-mono text-[12px] font-medium whitespace-nowrap text-fg hover:underline lg:text-[14px]"
+                className="shrink-0 font-mono text-[12px] font-medium whitespace-nowrap text-fg lg:text-[14px] link-anim"
               >
                 Verify ↗
               </a>
