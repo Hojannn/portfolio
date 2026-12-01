@@ -6,6 +6,8 @@ import Skills from './components/Skills.jsx'
 import Projects from './components/Projects.jsx'
 import Certificates from './components/Certificates.jsx'
 import Contact from './components/Contact.jsx'
+import Log from './components/Log.jsx'
+import LatestNote from './components/LatestNote.jsx'
 import useRoute from './hooks/useRoute.js'
 
 // Each navbar link shows one page; the page is picked from the URL hash.
@@ -14,9 +16,11 @@ const pages = {
     <>
       <Hero />
       <Marquee />
+      <LatestNote />
     </>
   ),
   about: About,
+  log: Log,
   stack: Skills,
   projects: Projects,
   certificates: Certificates,

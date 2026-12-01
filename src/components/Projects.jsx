@@ -10,7 +10,7 @@ export default function Projects() {
   return (
     <section className="bg-bg-alt">
       <div className="page-container section-y flex flex-col gap-14 lg:gap-20">
-        <SectionHeader index="04" label="Selected projects" bold="Things I've" italic="built." meta={range} />
+        <SectionHeader index="05" label="Selected projects" bold="Things I've" italic="built." meta={range} />
 
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-x-10 lg:gap-y-24">
           {projects.map((p, i) => (

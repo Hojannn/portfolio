@@ -1,8 +1,18 @@
 import site from '../data/site.js'
+import projects from '../data/projects.js'
+import certificates from '../data/certificates.js'
 import { SectionLabel } from './SectionHeader.jsx'
 
+const pad = (n) => String(n).padStart(2, '0')
+
 export default function About() {
-  const { about, stats } = site
+  const { about } = site
+  // Hand-written stats from site.js, plus counts computed from the data (hidden when zero).
+  const stats = [
+    ...site.stats,
+    projects.length > 0 && { value: pad(projects.length), label: 'Projects' },
+    certificates.length > 0 && { value: pad(certificates.length), label: 'Certificates' },
+  ].filter(Boolean)
 
   return (
     <section className="bg-bg-alt">
@@ -27,7 +37,7 @@ export default function About() {
           </div>
         </div>
 
-        <dl className="grid grid-cols-2 gap-y-6 lg:grid-cols-4 lg:gap-y-0">
+        <dl className="grid grid-cols-2 gap-y-6 lg:auto-cols-fr lg:grid-flow-col lg:grid-cols-none lg:gap-y-0">
           {stats.map((s) => (
             <div key={s.label} className="flex flex-col-reverse gap-2 border-t border-fg pt-4 lg:pt-6">
               <dt className="font-mono text-[12px] text-muted lg:text-[13px]">

@@ -7,7 +7,7 @@ export default function Certificates() {
   return (
     <section className="bg-bg">
       <div className="page-container section-y flex flex-col gap-10 lg:gap-20">
-        <SectionHeader index="05" label="Certificates" bold="Proof of" italic="learning." meta={`${total} total`} />
+        <SectionHeader index="06" label="Certificates" bold="Proof of" italic="learning." meta={`${total} total`} />
 
         <ol className="border-b border-line">
           {certificates.map((c, i) => {

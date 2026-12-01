@@ -4,7 +4,7 @@ const site = {
   lastName: 'Cadawas',
   initials: 'EJC.', // logo in the navbar — click it to go back to the home page
   year: 2026,
-  status: 'Open to internships',
+  status: 'Currently learning',
   tagline:
     'Computer Science student building clean, fast software — from backend systems to the interfaces people actually enjoy using.',
 
@@ -19,7 +19,7 @@ const site = {
     { text: 'Problem solver' },
     { text: 'Builder', italic: true },
     { text: 'Lifelong learner' },
-    { text: 'Open source', italic: true },
+    { text: 'Curious', italic: true },
     { text: 'Clean code' },
   ],
 
@@ -32,17 +32,16 @@ const site = {
     ],
   },
 
+  // Project and certificate counts are added automatically from the data files.
   stats: [
-    { value: '2nd', label: 'Year level' },
     { value: '3.8', label: 'GPA / 4.0' },
-    { value: '12+', label: 'Projects shipped', short: 'Projects' },
-    { value: '05', label: 'Certificates' },
   ],
 
+  // Leave a link as '' to hide its button on the Contact page.
   email: 'jouhanncadawas@gmail.com',
   github: 'https://github.com/Hojannn',
-  linkedin: 'https://linkedin.com/',
-  resume: '/resume.pdf',
+  linkedin: '', // e.g. 'https://linkedin.com/in/your-name'
+  resume: '', // put your file at public/resume.pdf, then set this to '/resume.pdf'
 }
 
 export default site

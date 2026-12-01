@@ -2,14 +2,17 @@ import { useState } from 'react'
 import ThemeToggle from './ThemeToggle.jsx'
 import site from '../data/site.js'
 import statusDot from '../assets/figma/status-dot.svg'
+import { routes } from '../hooks/useRoute.js'
 
+// Links to hidden pages (empty data lists) are left out automatically.
 const links = [
   { label: 'About', href: '#about' },
+  { label: 'Log', href: '#log' },
   { label: 'Stack', href: '#stack' },
   { label: 'Projects', href: '#projects' },
   { label: 'Certificates', href: '#certificates' },
   { label: 'Contact', href: '#contact' },
-]
+].filter((l) => routes.includes(l.href.slice(1)))
 
 export default function Navbar({ route }) {
   const [open, setOpen] = useState(false)
